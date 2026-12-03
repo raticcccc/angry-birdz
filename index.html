@@ -12,7 +12,10 @@
 <style>
   :root{--red:#ff3b30;--sky:#6fd0ff;--gold:#ffd23c;--grass:#6bcf4a;--glass:rgba(12,22,48,.84)}
   *{box-sizing:border-box}
-  html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-tap-highlight-color:transparent}
+  /* NOTE: only <html> is black. A black <body> would paint over MindAR's camera video (z-index -2) */
+  html{background:#000}
+  html,body{margin:0;height:100%;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-tap-highlight-color:transparent}
+  body{background:transparent}
   a-scene{position:fixed;inset:0}
   .hidden{display:none!important}
 
